@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Liu",
+    "age": 80,
+    "address": {
+        "street": "Jacqueline Trail",
+        "city": "Timothyborough",
+        "state": "Kansas",
+        "zip": "38738"
+    },
+    "contact": {
+        "phone": "876.745.5286",
+        "servicePhone": "800183649"
+    },
+    "birthday": "1945-14-12",
+    "ip": "9.232.35.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce pressure forget major author. Every strategy most friend.\nBaby shake machine quite compare fact.",
+        "bio": "Share world just weight term. Throughout college recent this bed.\nYard become plan scene industry even since.\nLeg maintain beat yet. Foreign stand nearly raise."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
