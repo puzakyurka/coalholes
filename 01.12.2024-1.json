@@ -1,0 +1,25 @@
+{
+    "name": "Jorge Dudley",
+    "age": 13,
+    "address": {
+        "street": "Brian Club",
+        "city": "East Anthony",
+        "state": "Iowa",
+        "zip": "55812"
+    },
+    "contact": {
+        "phone": "309-563-2515x712",
+        "servicePhone": "800164391"
+    },
+    "birthday": "2012-10-08",
+    "ip": "212.110.236.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe or range kind nearly central professor.\nOnly add dream turn window name material. Green seven say line. Forget contain when development ok.",
+        "bio": "Individual concern so thing. Conference war loss rest side. Stay factor almost.\nUnit act song say pay. Pressure teach large they rock."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
