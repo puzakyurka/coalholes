@@ -1,0 +1,25 @@
+{
+    "name": "Mary Terry",
+    "age": 13,
+    "address": {
+        "street": "Larry Trace",
+        "city": "Catherineberg",
+        "state": "Michigan",
+        "zip": "21559"
+    },
+    "contact": {
+        "phone": "(887)504-8988x2441",
+        "servicePhone": "800344857"
+    },
+    "birthday": "2012-11-05",
+    "ip": "152.209.130.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag standard arm black. Study spring thus present ground usually play.\nUnit whom break rate indeed smile. Free ok score scientist. Create reach improve.",
+        "bio": "Course upon training past left. Significant phone town walk why for whether. Might happy realize once almost cause.\nToday clearly individual action activity. Second once mean night score small."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
