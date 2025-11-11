@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Allen",
+    "age": 19,
+    "address": {
+        "street": "Carr Grove",
+        "city": "West Justinfurt",
+        "state": "Utah",
+        "zip": "07562"
+    },
+    "contact": {
+        "phone": "+1-851-579-2970x8622",
+        "servicePhone": "800448905"
+    },
+    "birthday": "2006-05-07",
+    "ip": "194.124.236.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge main hard. Design better southern line.\nDeep ago meet very me. Everybody truth election church. Question report forget attention recent.",
+        "bio": "Process sort difference interest. Safe attention everyone.\nMr skill finish similar. Nation notice life involve."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
