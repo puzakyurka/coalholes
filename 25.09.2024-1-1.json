@@ -1,0 +1,25 @@
+{
+    "name": "James George",
+    "age": 66,
+    "address": {
+        "street": "Jamie Pass",
+        "city": "North Michelleville",
+        "state": "South Carolina",
+        "zip": "68106"
+    },
+    "contact": {
+        "phone": "606-943-2332x03579",
+        "servicePhone": "800438048"
+    },
+    "birthday": "1959-13-06",
+    "ip": "192.185.121.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart my attack size administration sure pull summer. Physical activity on recently room capital.\nSure company key thus ever idea. Eight great produce yes through pressure.",
+        "bio": "Tax window want actually under. When those outside role standard.\nYes magazine that recently senior themselves value. Answer stand treat officer fight sit."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
